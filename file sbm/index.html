@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SBM Heartless | Raw Thoughts & Personal Journey</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Orbitron:wght@400;500;600&family=Roboto+Mono:wght@300;400&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/x-icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>💔</text></svg>">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="#" class="logo">SBM Heartless</a>
+            <ul class="nav-links">
+                <li><a href="#home"><i class="fas fa-home"></i> Home</a></li>
+                <li><a href="#articles"><i class="fas fa-book-open"></i> Thoughts</a></li>
+                <li><a href="#write"><i class="fas fa-pen"></i> Write</a></li>
+                <li><a href="#about"><i class="fas fa-skull"></i> About SBM</a></li>
+            </ul>
+            <button class="menu-toggle">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1>SBM Heartless</h1>
+            <p class="subtitle">Raw Thoughts. something Unfiltered. Personal Journey.</p>
+            <p class="hero-text">This is my personal space to document the journey through loneliness, pain, and self-discovery. No filters, no pretenses—just real thoughts from someone navigating through the darkness and try to survive himself.</p>
+            <div class="hero-buttons">
+                <a href="#write" class="btn">Write Raw Thoughts</a>
+                <a href="#articles" class="btn-secondary">Read My Journey</a>
+            </div>
+        </div>
+        <div class="hero-image">
+            <div class="floating-element">
+                <i class="fas fa-skull"></i>
+            </div>
+            <div class="floating-element">
+                <i class="fas fa-heart-broken"></i>
+            </div>
+            <div class="floating-element">
+                <i class="fas fa-feather-alt"></i>
+            </div>
+        </div>
+    </section>
+
+    <!-- Articles Section -->
+    <section class="articles-section" id="articles">
+        <div class="container">
+            <h2>Raw Thoughts</h2>
+            <p class="section-subtitle">Unfiltered entries from my journey</p>
+            
+            <div class="articles-container">
+                <!-- Articles will be dynamically added here -->
+                <div class="article-card" id="default-article">
+                    <div class="article-header">
+                        <h3>Welcome to SBM Heartless</h3>
+                        <span class="article-date">Today</span>
+                    </div>
+                    <div class="article-content">
+                        <p>This is my personal space for saying and updating, unfiltered expression. Here I document the journey through pain, loneliness, and whatever else comes with this human experience.</p>
+                        <p>Being "heartless" isn't about lacking emotion—it's about surviving when everything hurts. full filling evrey one emotions and desire. It's about building walls when you've been broken too many times. This is my truth, my therapy, my rebellion against pretending everything is okay when it's not.</p>
+                        <p>If you're here, you might understand. Or maybe you're just curious. Either way, welcome to the unfiltered thoughts of SBM Heartless.</p>
+                    </div>
+                    <div class="article-footer">
+                        <span class="article-tag">Introduction</span>
+                        <span class="article-tag">Raw</span>
+                        <span class="article-tag">Heartless</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="articles-placeholder" id="articles-placeholder">
+                <p>No thoughts recorded yet,this is a peice of sample. The void awaits my words.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Write Section -->
+    <section class="write-section" id="write">
+        <div class="container">
+            <h2>Write Raw Thoughts</h2>
+            <h3>life is beautiful when you understood it and i am still searching fot it</h3>
+            <p class="section-subtitle">No filters. No censorship. Just truth.</p>
+            
+            <div class="write-container">
+                <div class="form-group">
+                    <label for="article-title"><i class="fas fa-heading"></i> Thought Title</label>
+                    <input type="text" id="article-title" placeholder="What's on your mind?">
+                </div>
+                
+                <div class="form-group">
+                    <label for="article-content"><i class="fas fa-edit"></i> Your Raw Thoughts</label>
+                    <textarea id="article-content" rows="12" placeholder="Write without holding back..."></textarea>
+                </div>
+                
+                <div class="form-group">
+                    <label for="article-tags"><i class="fas fa-tags"></i> Tags (separate with commas)</label>
+                    <input type="text" id="article-tags" placeholder="e.g., pain, loneliness, survival, truth">
+                </div>
+                
+                <div class="form-actions">
+                    <button id="publish-article" class="btn">
+                        <i class="fas fa-fire"></i> Burn Into Memory
+                    </button>
+                    <button id="save-draft" class="btn-secondary">
+                        <i class="fas fa-save"></i> Save as Fragment
+                    </button>
+                    <button id="clear-form" class="btn-outline">
+                        <i class="fas fa-trash"></i> Erase
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about-section" id="about">
+        <div class="container">
+            <h2>About SBM Heartless</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>SBM Heartless isn't a persona—it's a state of being. It's what happens when you've felt too much, trusted too easily, and been broken too many times. The "heartless" part isn't about lacking emotion, but about surviving when emotions become overwhelming.</p>
+                    <p>This space exists because sometimes the only way to survive loneliness is to document it. To give voice to the pain, the anger, the numbness, and the occasional glimmers of something resembling hope.</p>
+                    <p>I don't promise positivity here. I promise honesty. If you're looking for motivational quotes and forced optimism, you won't find it here. What you will find is real human experience—raw, unfiltered, and unapologetic.</p>
+                    <p>This is my therapy. This is my rebellion. This is SBM Heartless.</p>
+                    
+                    <div class="inspirational-quote">
+                        <p><i class="fas fa-quote-left"></i> Sometimes you have to be heartless to survive in a world that breaks hearts for fun. <i class="fas fa-quote-right"></i></p>
+                        <p class="quote-author">- SBM Heartless</p>
+                    </div>
+                </div>
+                
+                <div class="about-image">
+                    <div class="image-placeholder">
+                        <i class="fas fa-skull"></i>
+                        <p>SBM Heartless</p>
+                    </div>
+                    <div class="about-links">
+                        <h4>The Heartless Manifesto</h4>
+                        <ul class="manifesto-list">
+                            <li><i class="fas fa-minus-circle"></i> No forced positivity</li>
+                            <li><i class="fas fa-minus-circle"></i> No pretending to be okay</li>
+                            <li><i class="fas fa-minus-circle"></i> No censorship of pain</li>
+                            <li><i class="fas fa-minus-circle"></i> No apologies for being broken</li>
+                            <li><i class="fas fa-minus-circle"></i> Just raw, unfiltered truth</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <h3>SBM Heartless</h3>
+                    <p>Raw thoughts from a broken journey</p>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Navigate</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#articles">Thoughts</a></li>
+                        <li><a href="#write">Write</a></li>
+                        <li><a href="#about">About SBM</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-actions">
+                    <h4>If You're Struggling</h4>
+                    <p>Even the heartless need support sometimes:</p>
+                    <ul class="help-links">
+                        <li><a href="https://www.crisistextline.org/" target="_blank">Crisis Text Line</a></li>
+                        <li><a href="https://www.7cups.com/" target="_blank">7 Cups - Free Listening</a></li>
+                        <li><a href="https://suicidepreventionlifeline.org/" target="_blank">Suicide Prevention Lifeline</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>Created with fragmented pieces of a broken heart | SBM Heartless © <span id="current-year"></span></p>
+                <p class="publish-note">To publish this darkness online, use GitHub Pages, Netlify, or any hosting that accepts shadows.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Success Message Modal -->
+    <div class="modal" id="success-modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <div class="modal-icon">
+                <i class="fas fa-skull"></i>
+            </div>
+            <h3>Thought Preserved</h3>
+            <p>Your raw thoughts have been added to the collection.</p>
+            <button class="btn" id="modal-ok">Acknowledge</button>
+        </div>
+    </div>
+
+    <!-- Script -->
+    <script src="script.js"></script>
+</body>
+</html>
